@@ -1,0 +1,9 @@
+{
+  "name": "commercialcleaningservicesmarineonsaintcroix",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Static microsite for Marine on Saint Croix Commercial Cleaning with a Vercel serverless lead intake function.",
+  "engines": {
+    "node": ">=18"
+  }
+}
